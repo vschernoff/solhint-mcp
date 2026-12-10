@@ -1,6 +1,6 @@
 {
   "name": "solhint-mcp",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "mcpName": "io.github.vschernoff/solhint-mcp",
   "description": "MCP server for Solhint: your AI coding agent lints and autofixes Solidity before an audit, with the same results as the Solhint CLI.",
   "main": "src/index.js",
