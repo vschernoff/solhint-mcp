@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.vschernoff/solhint-mcp",
-  "description": "MCP server for Solhint \u2014 lint and autofix Solidity smart contracts from any MCP client",
+  "description": "MCP server for Solhint: your AI coding agent lints and autofixes Solidity before an audit, with the same results as the Solhint CLI.",
   "repository": {
     "url": "https://github.com/vschernoff/solhint-mcp",
     "source": "github"

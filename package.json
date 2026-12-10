@@ -2,7 +2,7 @@
   "name": "solhint-mcp",
   "version": "0.1.10",
   "mcpName": "io.github.vschernoff/solhint-mcp",
-  "description": "MCP server for Solhint — lint and autofix Solidity smart contracts from any MCP client (Claude Code, Codex, Cursor, and others)",
+  "description": "MCP server for Solhint: your AI coding agent lints and autofixes Solidity before an audit, with the same results as the Solhint CLI.",
   "main": "src/index.js",
   "bin": {
     "solhint-mcp": "src/index.js"
@@ -19,7 +19,9 @@
     "solhint",
     "linter",
     "smart-contracts",
-    "security",
+    "audit",
+    "code-quality",
+    "static-analysis",
     "mcp",
     "model-context-protocol",
     "ai-agent",
