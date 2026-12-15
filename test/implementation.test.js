@@ -700,6 +700,12 @@ test('server.json advertises the version that package.json and npm ship', () => 
   // npm version does not touch server.json, so a release can leave it behind and
   // the MCP Registry rejects the publish as a duplicate. Catch it here instead.
   assert.equal(server.version, manifest.version)
+  // The MCP Registry rejects a description over 100 characters (422, invalid_schema),
+  // which is why server.json's is shorter than package.json's rather than identical.
+  assert.ok(
+    server.description.length <= 100,
+    `server.json description is ${server.description.length} chars; the MCP Registry caps it at 100`
+  )
   for (const pkg of server.packages) {
     assert.equal(pkg.version, manifest.version)
     assert.equal(pkg.identifier, manifest.name)
