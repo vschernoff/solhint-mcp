@@ -12,8 +12,16 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, windows-latest, macos-latest]
+        os: [ubuntu-latest, windows-latest]
         node: [20, 22]
+        # One macOS leg, not two. GitHub's macOS runners cancelled this job at the
+        # 15-minute mark with zero steps recorded on five consecutive pull requests
+        # (2026-11-25 .. 2026-12-22), each time needing a manual re-run, and on the
+        # last one the re-run was cancelled too. Linux and Windows already cover both
+        # Node versions; this leg stays as a canary for macOS-specific breakage.
+        include:
+          - os: macos-latest
+            node: 22
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
