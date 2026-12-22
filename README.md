@@ -33,7 +33,8 @@ Solhint `>=6.1.0 <7.0.0` installed in the project and otherwise uses its bundled
 to match it exactly run `npx solhint@6.2.5 'contracts/**/*.sol'`. The findings are the
 same — same rules, same line and column; only the formatting differs.
 
-**Requirements.** Node 20 or newer. Nothing else; no network calls, no account.
+**Requirements.** Node 20, or 22 and newer — the range `glob` requires, so Node 21 is out.
+Nothing else; no network calls, no account.
 
 **Evidence you can check.** CI on Linux, macOS and Windows against Node 20 and 22 and
 against Solhint 6.1.0, 6.2.4 and latest. Listed in the
@@ -63,7 +64,7 @@ directory:
 }
 ```
 
-Requires **Node.js 20 or newer**. On native Windows, a client that cannot start the
+Requires **Node.js 20, or 22 and newer**. On native Windows, a client that cannot start the
 server may need `"command": "cmd"` with `"args": ["/c", "npx", "-y", "solhint-mcp"]`:
 Node cannot spawn `npx.cmd` directly without a shell.
 
