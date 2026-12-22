@@ -4,7 +4,7 @@ Issues and pull requests are welcome.
 
 ## Getting set up
 
-Node.js 20 or newer.
+Node.js 20, or 22 and newer (the range `engines` declares).
 
 ```bash
 git clone https://github.com/vschernoff/solhint-mcp
